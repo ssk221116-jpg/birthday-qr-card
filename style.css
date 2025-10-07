@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000; /* কালো ব্যাকগ্রাউন্ড */
+    font-family: 'Courier New', Courier, monospace;
+    color: #0F0; /* সবুজ কোডিং কালার */
+    overflow: hidden;
+    text-align: center;
+}
+
+#container {
+    padding: 20px;
+}
+
+#message {
+    font-size: 5vw; /* বড় ফন্ট সাইজ */
+    opacity: 0; /* শুরুতে লুকানো থাকবে */
+    transition: opacity 2s ease-in-out;
+    white-space: pre; 
+}
+
+/* ম্যাট্রিক্স ইফেক্টের জন্য শ্যাডো ইফেক্ট */
+.matrix-effect {
+    text-shadow: 0 0 5px #0F0, 0 0 10px #0F0;
+}
